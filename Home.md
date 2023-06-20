@@ -12,4 +12,3 @@ Welkom bij de wiki van de opdracht proof of concept!
 
 🖲 [Testen](https://github.com/sannevanseeventer/Realtime-UltiTV/wiki/5.-Testen-%F0%9F%96%B2)
 
-🦵🏼 [Standups](https://github.com/sannevanseeventer/Realtime-UltiTV/wiki/6.-Standups%F0%9F%A6%B5%F0%9F%8F%BC) 
